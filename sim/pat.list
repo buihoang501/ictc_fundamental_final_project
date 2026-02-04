@@ -1,0 +1,16 @@
+reg_init_check
+reg_rw_check 
+div_val_check
+reg_reserved_check 
+reg_one_hot_check
+reg_byte_access_check
+cnt_ctrl_check 
+cnt_halt_req_check
+cnt_counting_check
+apb_protocol_check 
+apb_unaligned_check
+apb_multiple_access_check
+apb_slverr_check
+interrupt_check
+timer_en_high_to_low
+

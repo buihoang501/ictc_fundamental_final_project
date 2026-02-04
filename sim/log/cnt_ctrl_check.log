@@ -1,0 +1,170 @@
+# vsim -coverage -l cnt_ctrl_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit cnt_ctrl_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:26 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit cnt_ctrl_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Check Counter Control <<<<<<<<
+# ==============================/////\===========
+# --._._._. Default Mode ._._._.--
+#        100 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#        171 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# -----------------------------------------------------------
+#        570 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# ===== Clear all to 0 =====
+#        570 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR ON =====
+# =====Deassert Counter Enable In Default Mode=====
+#        651 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#        731 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+# --._._._. Base div_val Mode ._._._.--
+#        731 [TB_WRITE] addr=12'h000 data=32'h00000003
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#        811 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# -----------------------------------------------------------
+#       1010 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In Base Mode=====
+#       1010 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       1091 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       1171 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+# --._._._. Other Valid div_val ._._._.--
+#       1171 [TB_WRITE] addr=12'h000 data=32'h00000103
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       1271 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In div_val Mode=====
+#       1291 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       1371 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       1451 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+#       1451 [TB_WRITE] addr=12'h000 data=32'h00000203
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       1591 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In div_val Mode=====
+#       1611 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       1691 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       1771 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+#       1771 [TB_WRITE] addr=12'h000 data=32'h00000303
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       1991 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In div_val Mode=====
+#       2011 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       2091 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       2171 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+#       2171 [TB_WRITE] addr=12'h000 data=32'h00000403
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       2551 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In div_val Mode=====
+#       2571 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       2651 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       2731 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+#       2731 [TB_WRITE] addr=12'h000 data=32'h00000503
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       3431 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In div_val Mode=====
+#       3451 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       3531 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       3611 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+#       3611 [TB_WRITE] addr=12'h000 data=32'h00000603
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       4951 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In div_val Mode=====
+#       4971 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       5051 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       5131 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+#       5131 [TB_WRITE] addr=12'h000 data=32'h00000703
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       7751 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In div_val Mode=====
+#       7771 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       7851 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#       7931 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+#       7931 [TB_WRITE] addr=12'h000 data=32'h00000803
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#      13111 [PASS] Counter enable value is asserted: 1'b1
+# -----------------------------------------------------------
+# =====Deassert Counter Enable In div_val Mode=====
+#      13131 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#      13211 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# -----------------------------------------------------------
+#      13291 [PASS] Counter enable value is asserted: 1'b0
+# -----------------------------------------------------------
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 13391 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:27 on Dec 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

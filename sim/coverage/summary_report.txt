@@ -1,0 +1,69 @@
+Coverage Report Summary Data by instance
+
+=================================================================================
+=== Instance: /test_bench/timer_top_dut/apb_wait_state_inst
+=== Design Unit: work.apb_wait_state
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         2         2         0   100.00%
+    Expressions                     19        19         0   100.00%
+    Statements                      10        10         0   100.00%
+    Toggles                         10        10         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/timer_top_dut/register_inst
+=== Design Unit: work.register
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        72        72         0   100.00%
+    Conditions                      37        37         0   100.00%
+    Expressions                     42        42         0   100.00%
+    Statements                      78        78         0   100.00%
+    Toggles                        894       894         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/timer_top_dut/counter_ctrl_inst
+=== Design Unit: work.counter_ctrl
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        10        10         0   100.00%
+    Conditions                       4         4         0   100.00%
+    Expressions                     18        18         0   100.00%
+    Statements                      13        13         0   100.00%
+    Toggles                         60        60         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/timer_top_dut/interrupt_inst
+=== Design Unit: work.interrupt
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      2         2         0   100.00%
+    Statements                       1         1         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench/timer_top_dut
+=== Design Unit: work.timer_top
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                       1         1         0   100.00%
+    Toggles                        162       162         0   100.00%
+
+=================================================================================
+=== Instance: /test_bench
+=== Design Unit: work.test_bench
+=================================================================================
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                       103        63        40    61.16%
+    Conditions                      62        17        45    27.41%
+    Statements                     760       732        28    96.31%
+    Toggles                        242       177        65    73.14%
+
+
+Total Coverage By Instance (filtered view): 85.28%
+

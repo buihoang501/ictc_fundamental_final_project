@@ -1,0 +1,83 @@
+# vsim -coverage -l interrupt_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit interrupt_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:41 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit interrupt_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Interrupt Check <<<<<<<<
+# ==============================/////\===========
+# --._._._. TDR0 Register ._._._.--
+#        171 [TB_READ] addr=12'h004 rdata=32'h00000000
+# -----------------------------------------------------------
+#        171 [PASS] rdata=32'h00000000 at addr=12'h004 is correct
+# -----------------------------------------------------------
+# --._._._. TDR1 Register ._._._.--
+#        251 [TB_READ] addr=12'h008 rdata=32'h00000000
+# -----------------------------------------------------------
+#        251 [PASS] rdata=32'h00000000 at addr=12'h008 is correct
+# -----------------------------------------------------------
+# --._._._. TCMP0 Register ._._._.--
+#        331 [TB_READ] addr=12'h00c rdata=32'hffffffff
+# -----------------------------------------------------------
+#        331 [PASS] rdata=32'hffffffff at addr=12'h00c is correct
+# -----------------------------------------------------------
+# --._._._. TCMP1 Register ._._._.--
+#        411 [TB_READ] addr=12'h010 rdata=32'hffffffff
+# -----------------------------------------------------------
+#        411 [PASS] rdata=32'hffffffff at addr=12'h010 is correct
+# -----------------------------------------------------------
+# ===== Set Value To TDR0, TDR1 =====
+#        411 [TB_WRITE] addr=12'h004 data=32'hffffffff
+#        491 [TB_WRITE] addr=12'h008 data=32'hffffffff
+#        651 [TB_READ] addr=12'h004 rdata=32'hffffffff
+#        731 [TB_READ] addr=12'h008 rdata=32'hffffffff
+# ===== Enable Timer -> Counter Counting In Default Mode =====
+#        731 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+# ===== Check Interrupt Status =====
+#        891 [TB_READ] addr=12'h018 rdata=32'h00000001
+# -----------------------------------------------------------
+#        891 [PASS] rdata=32'h00000001 at addr=12'h018 is correct
+# -----------------------------------------------------------
+# ===== Enable Interrupt =====
+#       1090 [TB_WRITE] addr=12'h014 data=32'h00000001
+# ===== Wait one cycle Timer Interrupt Is Asserted =====
+#       1191 ==== [Pass] Interrupt is asserted 1'b1 =====
+# ===== Wait for more cycles =====
+#       1290 ==== [PASS] Interrupt is asserted 1'b1 =====
+# ===== Clear Interrupt Enable =====
+#       1290 [TB_WRITE] addr=12'h014 data=32'h00000000
+# ===== Wait one cycle Timer Interrupt Is Desserted =====
+#       1391 ==== [PASS] Interrupt is deasserted 1'b0 =====
+# ===== Enable Interrupt =====
+#       1391 [TB_WRITE] addr=12'h014 data=32'h00000001
+#       1471 ==== [PASS] Interrupt is asserted 1'b1 =====
+#       1471 ==== Current Counter Value: 33 =====
+# ===== Wait more cycles =====
+#       2470 ==== [PASS] Counter Continued When Interrupt Happened, Counter value: 82 =====
+# ===== Clear Interrupt Status =====
+#       2470 [TB_WRITE] addr=12'h018 data=32'h00000001
+# ===== Wait one cycle Timer Interrupt Is Desserted =====
+#       2571 ==== [PASS] Interrupt is deasserted 1'b0 =====
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 2671 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:42 on Dec 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

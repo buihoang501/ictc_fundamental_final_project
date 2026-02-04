@@ -1,0 +1,210 @@
+# vsim -coverage -l cnt_halt_req_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit cnt_halt_req_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:28 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit cnt_halt_req_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Check Counter With Halt Request  <<<<<<<<
+# ==============================/////\===========
+# ===== Non Debug MOde  =====
+#        100 [TB_WRITE] addr=12'h01c data=32'h00000001
+#        172 [PASS] Halt req is asserted: 1'b1
+# --._._._. Test Counter While Timer Enable And Div Mode  ._._._.--
+#        172 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#        551 [PASS] Counter count value: 16 
+# ====== Reset Counter Value And Deassert Timer_En =====
+#        551 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#        650 [TB_WRITE] addr=12'h000 data=32'h00000003
+# ===== PSLVERR OFF =====
+#       1011 cnt value: 15
+#       1011 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#       1012 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       1091 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#       1171 [TB_WRITE] addr=12'h000 data=32'h00000103
+# ===== PSLVERR OFF =====
+#       1831 cnt value: 15
+#       1831 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#       1832 [TB_WRITE] addr=12'h000 data=32'h00000102
+# ===== PSLVERR OFF =====
+#       1911 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#       1991 [TB_WRITE] addr=12'h000 data=32'h00000203
+# ===== PSLVERR OFF =====
+#       3251 cnt value: 15
+#       3251 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#       3252 [TB_WRITE] addr=12'h000 data=32'h00000202
+# ===== PSLVERR OFF =====
+#       3331 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#       3411 [TB_WRITE] addr=12'h000 data=32'h00000303
+# ===== PSLVERR OFF =====
+#       5871 cnt value: 15
+#       5871 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#       5872 [TB_WRITE] addr=12'h000 data=32'h00000302
+# ===== PSLVERR OFF =====
+#       5951 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#       6031 [TB_WRITE] addr=12'h000 data=32'h00000403
+# ===== PSLVERR OFF =====
+#      10891 cnt value: 15
+#      10891 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#      10892 [TB_WRITE] addr=12'h000 data=32'h00000402
+# ===== PSLVERR OFF =====
+#      10971 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#      11051 [TB_WRITE] addr=12'h000 data=32'h00000503
+# ===== PSLVERR OFF =====
+#      20711 cnt value: 15
+#      20711 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#      20712 [TB_WRITE] addr=12'h000 data=32'h00000502
+# ===== PSLVERR OFF =====
+#      20791 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#      20871 [TB_WRITE] addr=12'h000 data=32'h00000603
+# ===== PSLVERR OFF =====
+#      40131 cnt value: 15
+#      40131 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#      40132 [TB_WRITE] addr=12'h000 data=32'h00000602
+# ===== PSLVERR OFF =====
+#      40211 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#      40291 [TB_WRITE] addr=12'h000 data=32'h00000703
+# ===== PSLVERR OFF =====
+#      78751 cnt value: 15
+#      78751 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#      78752 [TB_WRITE] addr=12'h000 data=32'h00000702
+# ===== PSLVERR OFF =====
+#      78831 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#      78911 [TB_WRITE] addr=12'h000 data=32'h00000803
+# ===== PSLVERR OFF =====
+#     155771 cnt value: 15
+#     155771 [PASS] Counter count value: 15 
+# ===== CLear all to 0 =====
+#     155772 [TB_WRITE] addr=12'h000 data=32'h00000802
+# ===== PSLVERR OFF =====
+#     155851 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#     155931 [TB_WRITE] addr=12'h000 data=32'h00000003
+# ===== PSLVERR OFF =====
+#     156091 [TB_READ] addr=12'h01c rdata=32'h00000001
+#     156091 [PASS] Halt ack is not asserted: 1'b0
+# ===== Deassert Halt req  =====
+#     156091 [TB_WRITE] addr=12'h01c data=32'h00000000
+#     156172 [PASS] Halt req is deasserted: 1'b0
+# ===== Enable Debug Mode  =====
+# ===== Check Halt Request And Halt Ack  =====
+# ===== Assert Halt Req  =====
+#     156191 [TB_WRITE] addr=12'h01c data=32'h00000001
+#     156272 [PASS] Halt req is asserted: 1'b1
+#     156351 [TB_READ] addr=12'h01c rdata=32'h00000003
+# ===== Assert Halt Ack  =====
+#     156351 [PASS] Halt ack is asserted: 1'b1
+# ===== Deassert Halt req  =====
+#     156351 [TB_WRITE] addr=12'h01c data=32'h00000000
+#     156432 [PASS] Halt req is deasserted: 1'b0
+#     156511 [TB_READ] addr=12'h01c rdata=32'h00000000
+# ===== Deassert Halt ack  =====
+#     156511 [PASS] Halt ack is deasserted: 1'b0
+# --._._._. Set Up Counter Default Mode Timer_En= 1 Div_En=0  ._._._.--
+#     156511 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR ON =====
+#     156671 cnt value: 26
+# ===== Assert Halt Req  =====
+#     156671 [TB_WRITE] addr=12'h01c data=32'h00000001
+#     156751 cnt keep value: 29
+# ===== Wait for more cycles =====
+#     157151 [PASS] Counter keeps value 29
+# ===== Deassert Halt req  =====
+#     157151 [TB_WRITE] addr=12'h01c data=32'h00000000
+#     157232 [PASS] Counter continue counting value 30
+# ===== CLear all to 0 =====
+#     157232 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR ON =====
+#     157311 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR ON =====
+# --._._._. Set Up Counter Base Mode Timer_En= 1 Div_En=1 div_val =0   ._._._.--
+#     157391 [TB_WRITE] addr=12'h000 data=32'h00000003
+# ===== PSLVERR OFF =====
+#     157551 cnt value: 46
+# ===== Assert Halt Req  =====
+#     157551 [TB_WRITE] addr=12'h01c data=32'h00000001
+#     157631 cnt keep value: 49
+# ===== Wait for more cycles =====
+#     158031 [PASS] Counter keeps value 49
+# ===== Deassert Halt req  =====
+#     158031 [TB_WRITE] addr=12'h01c data=32'h00000000
+#     158112 [PASS] Counter continue counting value 50
+# ===== CLear all to 0 =====
+#     158112 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#     158191 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# --._._._. Set Up Counter div_val=1 Timer_En= 1 Div_En=1    ._._._.--
+#     158271 [TB_WRITE] addr=12'h000 data=32'h00000103
+# ===== PSLVERR OFF =====
+#     158491 cnt value: 4
+# ===== Assert Halt Req  =====
+#     158491 [TB_WRITE] addr=12'h01c data=32'h00000001
+#     158571 cnt keep value: 5
+# ===== Wait for more cycles =====
+#     159351 [PASS] Counter keeps value 5
+# ===== Deassert Halt req  =====
+#     159351 [TB_WRITE] addr=12'h01c data=32'h00000000
+#     159432 [PASS] Counter continue counting value 6
+# ===== CLear all to 0 =====
+#     159432 [TB_WRITE] addr=12'h000 data=32'h00000102
+# ===== PSLVERR OFF =====
+#     159511 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# --._._._. Set Up Counter div_val=2 Timer_En= 1 Div_En=1    ._._._.--
+#     159591 [TB_WRITE] addr=12'h000 data=32'h00000203
+# ===== PSLVERR OFF =====
+#     159971 cnt value: 4
+# ===== Assert Halt Req  =====
+#     159971 [TB_WRITE] addr=12'h01c data=32'h00000001
+#     160051 cnt keep value: 4
+# ===== Wait for more cycles =====
+#     161631 [PASS] Counter keeps value 4
+# ===== Deassert Halt req  =====
+#     161631 [TB_WRITE] addr=12'h01c data=32'h00000000
+#     161712 [PASS] Counter continue counting value 5
+# ===== CLear all to 0 =====
+#     161712 [TB_WRITE] addr=12'h000 data=32'h00000202
+# ===== PSLVERR OFF =====
+#     161791 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 161971 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:29 on Dec 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

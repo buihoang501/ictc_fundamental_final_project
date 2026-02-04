@@ -1,0 +1,262 @@
+# vsim -coverage -l apb_protocol_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit apb_protocol_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:32 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit apb_protocol_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Check APB Protocol <<<<<<<<
+# ==============================/////\===========
+# --._._._. TCR Register ._._._.--
+# ====== [Setup Phrase] psel=1'b0 [Access Phrase] penable = 1'b1  ========
+#        100 [TB_WRITE] addr=12'h000 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        151 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        231 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#        251 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        251 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ====== [Setup Phrase] psel=1'b1 [Access Phrase] penable = 1'b0  ========
+#        251 [TB_WRITE] addr=12'h000 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        311 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        391 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#        411 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        411 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# --._._._. TDR0 Register ._._._.--
+# ====== [Setup Phrase] psel=1'b0 [Access Phrase] penable = 1'b1  ========
+#        411 [TB_WRITE] addr=12'h004 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        471 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        551 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#        571 [TB_READ] addr=12'h004 rdata=32'h00000000
+# -----------------------------------------------------------
+#        571 [PASS] rdata=32'h00000000 at addr=12'h004 is correct
+# -----------------------------------------------------------
+# ====== [Setup Phrase] psel=1'b1 [Access Phrase] penable = 1'b0  ========
+#        571 [TB_WRITE] addr=12'h004 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        631 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        711 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#        731 [TB_READ] addr=12'h004 rdata=32'h00000000
+# -----------------------------------------------------------
+#        731 [PASS] rdata=32'h00000000 at addr=12'h004 is correct
+# -----------------------------------------------------------
+# --._._._. TDR1 Register ._._._.--
+# ====== [Setup Phrase] psel=1'b0 [Access Phrase] penable = 1'b1  ========
+#        731 [TB_WRITE] addr=12'h008 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        791 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        871 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#        891 [TB_READ] addr=12'h008 rdata=32'h00000000
+# -----------------------------------------------------------
+#        891 [PASS] rdata=32'h00000000 at addr=12'h008 is correct
+# -----------------------------------------------------------
+# ====== [Setup Phrase] psel=1'b1 [Access Phrase] penable = 1'b0  ========
+#        891 [TB_WRITE] addr=12'h008 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#        951 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1031 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       1051 [TB_READ] addr=12'h008 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1051 [PASS] rdata=32'h00000000 at addr=12'h008 is correct
+# -----------------------------------------------------------
+# --._._._. TCMP0 Register ._._._.--
+# ====== [Setup Phrase] psel=1'b0 [Access Phrase] penable = 1'b1  ========
+#       1051 [TB_WRITE] addr=12'h00c data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1111 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1191 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       1211 [TB_READ] addr=12'h00c rdata=32'h00000000
+# -----------------------------------------------------------
+#       1211 [PASS] rdata=32'h00000000 at addr=12'h00c is correct
+# -----------------------------------------------------------
+# ====== [Setup Phrase] psel=1'b1 [Access Phrase] penable = 1'b0  ========
+#       1211 [TB_WRITE] addr=12'h00c data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1271 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1351 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       1371 [TB_READ] addr=12'h00c rdata=32'h00000000
+# -----------------------------------------------------------
+#       1371 [PASS] rdata=32'h00000000 at addr=12'h00c is correct
+# -----------------------------------------------------------
+# --._._._. TCMP1 Register ._._._.--
+# ====== [Setup Phrase] psel=1'b0 [Access Phrase] penable = 1'b1  ========
+#       1371 [TB_WRITE] addr=12'h010 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1431 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1511 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       1531 [TB_READ] addr=12'h010 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1531 [PASS] rdata=32'h00000000 at addr=12'h010 is correct
+# -----------------------------------------------------------
+# ====== [Setup Phrase] psel=1'b1 [Access Phrase] penable = 1'b0  ========
+#       1531 [TB_WRITE] addr=12'h010 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1591 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1671 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       1691 [TB_READ] addr=12'h010 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1691 [PASS] rdata=32'h00000000 at addr=12'h010 is correct
+# -----------------------------------------------------------
+# --._._._. TIER Register ._._._.--
+# ====== [Setup Phrase] psel=1'b0 [Access Phrase] penable = 1'b1  ========
+#       1691 [TB_WRITE] addr=12'h014 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1751 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1831 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       1851 [TB_READ] addr=12'h014 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1851 [PASS] rdata=32'h00000000 at addr=12'h014 is correct
+# -----------------------------------------------------------
+# ====== [Setup Phrase] psel=1'b1 [Access Phrase] penable = 1'b0  ========
+#       1851 [TB_WRITE] addr=12'h014 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1911 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       1991 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       2011 [TB_READ] addr=12'h014 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2011 [PASS] rdata=32'h00000000 at addr=12'h014 is correct
+# -----------------------------------------------------------
+# --._._._. TISR Register ._._._.--
+# ====== [Setup Phrase] psel=1'b0 [Access Phrase] penable = 1'b1  ========
+#       2011 [TB_WRITE] addr=12'h018 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       2071 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       2151 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       2171 [TB_READ] addr=12'h018 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2171 [PASS] rdata=32'h00000000 at addr=12'h018 is correct
+# -----------------------------------------------------------
+# ====== [Setup Phrase] psel=1'b1 [Access Phrase] penable = 1'b0  ========
+#       2171 [TB_WRITE] addr=12'h018 data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       2231 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       2311 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       2331 [TB_READ] addr=12'h018 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2331 [PASS] rdata=32'h00000000 at addr=12'h018 is correct
+# -----------------------------------------------------------
+# --._._._. THCSR Register ._._._.--
+# ====== [Setup Phrase] psel=1'b0 [Access Phrase] penable = 1'b1  ========
+#       2331 [TB_WRITE] addr=12'h01c data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       2391 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       2471 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       2491 [TB_READ] addr=12'h01c rdata=32'h00000000
+# -----------------------------------------------------------
+#       2491 [PASS] rdata=32'h00000000 at addr=12'h01c is correct
+# -----------------------------------------------------------
+# ====== [Setup Phrase] psel=1'b1 [Access Phrase] penable = 1'b0  ========
+#       2491 [TB_WRITE] addr=12'h01c data=32'h55555555
+# ===== [Write Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       2551 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+# ===== [Read Access] Check Pready Response =====
+# -----------------------------------------------------------
+#       2631 [PASS] Pready is not asserted: 1'b0
+# -----------------------------------------------------------
+#       2651 [TB_READ] addr=12'h01c rdata=32'h00000000
+# -----------------------------------------------------------
+#       2651 [PASS] rdata=32'h00000000 at addr=12'h01c is correct
+# -----------------------------------------------------------
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 2751 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:33 on Dec 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

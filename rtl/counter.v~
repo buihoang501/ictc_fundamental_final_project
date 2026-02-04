@@ -1,0 +1,13 @@
+module counter
+(
+    input wire cnt_en,
+    input wire [63:0] load_value,
+    output reg [63:0] cnt
+);
+    always @(*) begin
+        if(cnt_en)
+            cnt = cnt + 1;
+        else
+            cnt = load_value;
+    end
+endmodule

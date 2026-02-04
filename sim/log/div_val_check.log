@@ -1,0 +1,66 @@
+# vsim -coverage -l div_val_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit div_val_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:18 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit div_val_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Check div_val  <<<<<<<<
+# ==============================/////\===========
+# Write 0 to div_val
+# Initial register value
+#        100 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#        251 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        251 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# Write 4 to div_val
+#        251 [TB_WRITE] addr=12'h000 data=32'h00000400
+# ===== PSLVERR OFF =====
+#        411 [TB_READ] addr=12'h000 rdata=32'h00000400
+# -----------------------------------------------------------
+#        411 [PASS] rdata=32'h00000400 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# Write 8 to div_val
+#        411 [TB_WRITE] addr=12'h000 data=32'h00000800
+# ===== PSLVERR OFF =====
+#        571 [TB_READ] addr=12'h000 rdata=32'h00000800
+# -----------------------------------------------------------
+#        571 [PASS] rdata=32'h00000800 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# Write 10 to div_val
+#        571 [TB_WRITE] addr=12'h000 data=32'h00000a00
+# ===== PSLVERR ON =====
+#        731 [TB_READ] addr=12'h000 rdata=32'h00000800
+# -----------------------------------------------------------
+#        731 [PASS] rdata=32'h00000800 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# Write 2 to div_val
+#        731 [TB_WRITE] addr=12'h000 data=32'h00000200
+# ===== PSLVERR OFF =====
+#        891 [TB_READ] addr=12'h000 rdata=32'h00000200
+# -----------------------------------------------------------
+#        891 [PASS] rdata=32'h00000200 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 991 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:19 on Dec 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

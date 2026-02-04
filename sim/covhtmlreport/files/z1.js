@@ -1,0 +1,2 @@
+var g_data = {"7":{"st":"inst","pa":0,"n":"/test_bench","l":"Verilog","sn":1,"ln":0,"du":{"n":"work.test_bench","s":1,"b":1},"bc":[{"n":"test_bench","s":7,"z":1}],"loc":{"cp":64.51,"data":{"s":[760,732,1],"b":[103,63,1],"fc":[62,17,1],"t":[242,177,1]}}},"1":{"st":"du","pa":0,"n":"work.test_bench","l":"Verilog","sn":1,"ln":4,"one_inst":7,"loc":{"cp":64.51,"data":{"s":[760,732,1],"b":[103,63,1],"fc":[62,17,1],"t":[242,177,1]}}}};
+processSummaryData(g_data);

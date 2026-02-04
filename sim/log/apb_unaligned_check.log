@@ -1,0 +1,135 @@
+# vsim -coverage -l apb_unaligned_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit apb_unaligned_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:34 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit apb_unaligned_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: APB Unaligned <<<<<<<<
+# ==============================/////\===========
+#        100 [TB_WRITE] addr=12'h001 data=32'h5a5a5a5a
+#        251 [TB_READ] addr=12'h001 rdata=32'h00000000
+# -----------------------------------------------------------
+#        251 [PASS] rdata=32'h00000000 at addr=12'h001 is correct
+# -----------------------------------------------------------
+#        251 [TB_WRITE] addr=12'h002 data=32'h5a5a5a5a
+#        411 [TB_READ] addr=12'h002 rdata=32'h00000000
+# -----------------------------------------------------------
+#        411 [PASS] rdata=32'h00000000 at addr=12'h002 is correct
+# -----------------------------------------------------------
+#        411 [TB_WRITE] addr=12'h003 data=32'h5a5a5a5a
+#        571 [TB_READ] addr=12'h003 rdata=32'h00000000
+# -----------------------------------------------------------
+#        571 [PASS] rdata=32'h00000000 at addr=12'h003 is correct
+# -----------------------------------------------------------
+#        571 [TB_WRITE] addr=12'h005 data=32'h5a5a5a5a
+#        731 [TB_READ] addr=12'h005 rdata=32'h00000000
+# -----------------------------------------------------------
+#        731 [PASS] rdata=32'h00000000 at addr=12'h005 is correct
+# -----------------------------------------------------------
+#        731 [TB_WRITE] addr=12'h006 data=32'h5a5a5a5a
+#        891 [TB_READ] addr=12'h006 rdata=32'h00000000
+# -----------------------------------------------------------
+#        891 [PASS] rdata=32'h00000000 at addr=12'h006 is correct
+# -----------------------------------------------------------
+#        891 [TB_WRITE] addr=12'h007 data=32'h5a5a5a5a
+#       1051 [TB_READ] addr=12'h007 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1051 [PASS] rdata=32'h00000000 at addr=12'h007 is correct
+# -----------------------------------------------------------
+#       1051 [TB_WRITE] addr=12'h009 data=32'h5a5a5a5a
+#       1211 [TB_READ] addr=12'h009 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1211 [PASS] rdata=32'h00000000 at addr=12'h009 is correct
+# -----------------------------------------------------------
+#       1211 [TB_WRITE] addr=12'h00a data=32'h5a5a5a5a
+#       1371 [TB_READ] addr=12'h00a rdata=32'h00000000
+# -----------------------------------------------------------
+#       1371 [PASS] rdata=32'h00000000 at addr=12'h00a is correct
+# -----------------------------------------------------------
+#       1371 [TB_WRITE] addr=12'h00b data=32'h5a5a5a5a
+#       1531 [TB_READ] addr=12'h00b rdata=32'h00000000
+# -----------------------------------------------------------
+#       1531 [PASS] rdata=32'h00000000 at addr=12'h00b is correct
+# -----------------------------------------------------------
+#       1531 [TB_WRITE] addr=12'h00d data=32'h5a5a5a5a
+#       1691 [TB_READ] addr=12'h00d rdata=32'h00000000
+# -----------------------------------------------------------
+#       1691 [PASS] rdata=32'h00000000 at addr=12'h00d is correct
+# -----------------------------------------------------------
+#       1691 [TB_WRITE] addr=12'h00e data=32'h5a5a5a5a
+#       1851 [TB_READ] addr=12'h00e rdata=32'h00000000
+# -----------------------------------------------------------
+#       1851 [PASS] rdata=32'h00000000 at addr=12'h00e is correct
+# -----------------------------------------------------------
+#       1851 [TB_WRITE] addr=12'h00f data=32'h5a5a5a5a
+#       2011 [TB_READ] addr=12'h00f rdata=32'h00000000
+# -----------------------------------------------------------
+#       2011 [PASS] rdata=32'h00000000 at addr=12'h00f is correct
+# -----------------------------------------------------------
+#       2011 [TB_WRITE] addr=12'h011 data=32'h5a5a5a5a
+#       2171 [TB_READ] addr=12'h011 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2171 [PASS] rdata=32'h00000000 at addr=12'h011 is correct
+# -----------------------------------------------------------
+#       2171 [TB_WRITE] addr=12'h012 data=32'h5a5a5a5a
+#       2331 [TB_READ] addr=12'h012 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2331 [PASS] rdata=32'h00000000 at addr=12'h012 is correct
+# -----------------------------------------------------------
+#       2331 [TB_WRITE] addr=12'h013 data=32'h5a5a5a5a
+#       2491 [TB_READ] addr=12'h013 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2491 [PASS] rdata=32'h00000000 at addr=12'h013 is correct
+# -----------------------------------------------------------
+#       2491 [TB_WRITE] addr=12'h015 data=32'h5a5a5a5a
+#       2651 [TB_READ] addr=12'h015 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2651 [PASS] rdata=32'h00000000 at addr=12'h015 is correct
+# -----------------------------------------------------------
+#       2651 [TB_WRITE] addr=12'h016 data=32'h5a5a5a5a
+#       2811 [TB_READ] addr=12'h016 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2811 [PASS] rdata=32'h00000000 at addr=12'h016 is correct
+# -----------------------------------------------------------
+#       2811 [TB_WRITE] addr=12'h017 data=32'h5a5a5a5a
+#       2971 [TB_READ] addr=12'h017 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2971 [PASS] rdata=32'h00000000 at addr=12'h017 is correct
+# -----------------------------------------------------------
+#       2971 [TB_WRITE] addr=12'h019 data=32'h5a5a5a5a
+#       3131 [TB_READ] addr=12'h019 rdata=32'h00000000
+# -----------------------------------------------------------
+#       3131 [PASS] rdata=32'h00000000 at addr=12'h019 is correct
+# -----------------------------------------------------------
+#       3131 [TB_WRITE] addr=12'h01a data=32'h5a5a5a5a
+#       3291 [TB_READ] addr=12'h01a rdata=32'h00000000
+# -----------------------------------------------------------
+#       3291 [PASS] rdata=32'h00000000 at addr=12'h01a is correct
+# -----------------------------------------------------------
+#       3291 [TB_WRITE] addr=12'h01b data=32'h5a5a5a5a
+#       3451 [TB_READ] addr=12'h01b rdata=32'h00000000
+# -----------------------------------------------------------
+#       3451 [PASS] rdata=32'h00000000 at addr=12'h01b is correct
+# -----------------------------------------------------------
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 3551 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:35 on Dec 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

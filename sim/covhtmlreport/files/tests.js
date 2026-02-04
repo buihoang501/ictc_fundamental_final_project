@@ -1,0 +1,2 @@
+var g_data = {"0":"apb_multiple_access_check","1":"apb_protocol_check","2":"apb_slverr_check","3":"apb_unaligned_check","4":"cnt_counting_check","5":"cnt_ctrl_check","6":"cnt_halt_req_check","7":"div_val_check","8":"interrupt_check","9":"reg_byte_access_check","10":"reg_init_check","11":"reg_one_hot_check","12":"reg_reserved_check","13":"reg_rw_check","14":"timer_en_high_to_low"};
+processTestsData(g_data);

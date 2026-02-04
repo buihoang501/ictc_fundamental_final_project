@@ -1,0 +1,74 @@
+# vsim -coverage -l reg_reserved_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit reg_reserved_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:20 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit reg_reserved_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Check Reserved Register <<<<<<<<
+# ==============================/////\===========
+# --._._._.  ADDR 12'h20 Register ._._._.--
+#        100 [TB_WRITE] addr=12'h020 data=32'h33333333
+#        251 [TB_READ] addr=12'h020 rdata=32'h00000000
+# -----------------------------------------------------------
+#        251 [PASS] rdata=32'h00000000 at addr=12'h020 is correct
+# -----------------------------------------------------------
+#        251 [TB_WRITE] addr=12'h020 data=32'hffffffff
+#        411 [TB_READ] addr=12'h020 rdata=32'h00000000
+# -----------------------------------------------------------
+#        411 [PASS] rdata=32'h00000000 at addr=12'h020 is correct
+# -----------------------------------------------------------
+# --._._._. ADDR 12'h800 Register ._._._.--
+#        411 [TB_WRITE] addr=12'h800 data=32'h33333333
+#        571 [TB_READ] addr=12'h800 rdata=32'h00000000
+# -----------------------------------------------------------
+#        571 [PASS] rdata=32'h00000000 at addr=12'h800 is correct
+# -----------------------------------------------------------
+#        571 [TB_WRITE] addr=12'h800 data=32'hffffffff
+#        731 [TB_READ] addr=12'h800 rdata=32'h00000000
+# -----------------------------------------------------------
+#        731 [PASS] rdata=32'h00000000 at addr=12'h800 is correct
+# -----------------------------------------------------------
+# --._._._. ADDR 12'h804 Register ._._._.--
+#        731 [TB_WRITE] addr=12'h804 data=32'h33333333
+#        891 [TB_READ] addr=12'h804 rdata=32'h00000000
+# -----------------------------------------------------------
+#        891 [PASS] rdata=32'h00000000 at addr=12'h804 is correct
+# -----------------------------------------------------------
+#        891 [TB_WRITE] addr=12'h804 data=32'hffffffff
+#       1051 [TB_READ] addr=12'h804 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1051 [PASS] rdata=32'h00000000 at addr=12'h804 is correct
+# -----------------------------------------------------------
+# --._._._. ADDR 12'hfff Register ._._._.--
+#       1051 [TB_WRITE] addr=12'hfff data=32'h33333333
+#       1211 [TB_READ] addr=12'hfff rdata=32'h00000000
+# -----------------------------------------------------------
+#       1211 [PASS] rdata=32'h00000000 at addr=12'hfff is correct
+# -----------------------------------------------------------
+#       1211 [TB_WRITE] addr=12'hfff data=32'hffffffff
+#       1371 [TB_READ] addr=12'hfff rdata=32'h00000000
+# -----------------------------------------------------------
+#       1371 [PASS] rdata=32'h00000000 at addr=12'hfff is correct
+# -----------------------------------------------------------
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 1471 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:21 on Dec 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

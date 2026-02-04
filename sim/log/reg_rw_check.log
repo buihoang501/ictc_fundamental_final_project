@@ -1,0 +1,243 @@
+# vsim -coverage -l reg_rw_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit reg_rw_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:16 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit reg_rw_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Check R/W Register <<<<<<<<
+# ==============================/////\===========
+# --._._._. TCR Register ._._._.--
+#        100 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#        251 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        251 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+#        251 [TB_WRITE] addr=12'h000 data=32'h33333333
+# ===== PSLVERR OFF =====
+#        411 [TB_READ] addr=12'h000 rdata=32'h00000303
+# -----------------------------------------------------------
+#        411 [PASS] rdata=32'h00000303 at addr=12'h000 is correct
+# -----------------------------------------------------------
+#        411 [TB_WRITE] addr=12'h000 data=32'haaaaaaaa
+# ===== PSLVERR ON =====
+#        571 [TB_READ] addr=12'h000 rdata=32'h00000303
+# -----------------------------------------------------------
+#        571 [PASS] rdata=32'h00000303 at addr=12'h000 is correct
+# -----------------------------------------------------------
+#        571 [TB_WRITE] addr=12'h000 data=32'hffffffff
+# ===== PSLVERR ON =====
+#        731 [TB_READ] addr=12'h000 rdata=32'h00000303
+# -----------------------------------------------------------
+#        731 [PASS] rdata=32'h00000303 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# --._._._. TDR0 Register ._._._.--
+#        731 [TB_WRITE] addr=12'h004 data=32'h00000000
+#        891 [TB_READ] addr=12'h004 rdata=32'h00000000
+# -----------------------------------------------------------
+#        891 [PASS] rdata=32'h00000000 at addr=12'h004 is correct
+# -----------------------------------------------------------
+#        891 [TB_WRITE] addr=12'h004 data=32'h33333333
+#       1051 [TB_READ] addr=12'h004 rdata=32'h33333333
+# -----------------------------------------------------------
+#       1051 [PASS] rdata=32'h33333333 at addr=12'h004 is correct
+# -----------------------------------------------------------
+#       1051 [TB_WRITE] addr=12'h004 data=32'haaaaaaaa
+#       1211 [TB_READ] addr=12'h004 rdata=32'haaaaaaaa
+# -----------------------------------------------------------
+#       1211 [PASS] rdata=32'haaaaaaaa at addr=12'h004 is correct
+# -----------------------------------------------------------
+#       1211 [TB_WRITE] addr=12'h004 data=32'hffffffff
+#       1371 [TB_READ] addr=12'h004 rdata=32'hffffffff
+# -----------------------------------------------------------
+#       1371 [PASS] rdata=32'hffffffff at addr=12'h004 is correct
+# -----------------------------------------------------------
+# --._._._. TDR1 Register ._._._.--
+#       1371 [TB_WRITE] addr=12'h008 data=32'h00000000
+#       1531 [TB_READ] addr=12'h008 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1531 [PASS] rdata=32'h00000000 at addr=12'h008 is correct
+# -----------------------------------------------------------
+#       1531 [TB_WRITE] addr=12'h008 data=32'h33333333
+#       1691 [TB_READ] addr=12'h008 rdata=32'h33333333
+# -----------------------------------------------------------
+#       1691 [PASS] rdata=32'h33333333 at addr=12'h008 is correct
+# -----------------------------------------------------------
+#       1691 [TB_WRITE] addr=12'h008 data=32'haaaaaaaa
+#       1851 [TB_READ] addr=12'h008 rdata=32'haaaaaaaa
+# -----------------------------------------------------------
+#       1851 [PASS] rdata=32'haaaaaaaa at addr=12'h008 is correct
+# -----------------------------------------------------------
+#       1851 [TB_WRITE] addr=12'h008 data=32'hffffffff
+#       2011 [TB_READ] addr=12'h008 rdata=32'hffffffff
+# -----------------------------------------------------------
+#       2011 [PASS] rdata=32'hffffffff at addr=12'h008 is correct
+# -----------------------------------------------------------
+# --._._._. TCMP0 Register ._._._.--
+#       2011 [TB_WRITE] addr=12'h00c data=32'h00000000
+#       2171 [TB_READ] addr=12'h00c rdata=32'h00000000
+# -----------------------------------------------------------
+#       2171 [PASS] rdata=32'h00000000 at addr=12'h00c is correct
+# -----------------------------------------------------------
+#       2171 [TB_WRITE] addr=12'h00c data=32'h33333333
+#       2331 [TB_READ] addr=12'h00c rdata=32'h33333333
+# -----------------------------------------------------------
+#       2331 [PASS] rdata=32'h33333333 at addr=12'h00c is correct
+# -----------------------------------------------------------
+#       2331 [TB_WRITE] addr=12'h00c data=32'haaaaaaaa
+#       2491 [TB_READ] addr=12'h00c rdata=32'haaaaaaaa
+# -----------------------------------------------------------
+#       2491 [PASS] rdata=32'haaaaaaaa at addr=12'h00c is correct
+# -----------------------------------------------------------
+#       2491 [TB_WRITE] addr=12'h00c data=32'hffffffff
+#       2651 [TB_READ] addr=12'h00c rdata=32'hffffffff
+# -----------------------------------------------------------
+#       2651 [PASS] rdata=32'hffffffff at addr=12'h00c is correct
+# -----------------------------------------------------------
+# --._._._. TCMP1 Register ._._._.--
+#       2651 [TB_WRITE] addr=12'h010 data=32'h00000000
+#       2811 [TB_READ] addr=12'h010 rdata=32'h00000000
+# -----------------------------------------------------------
+#       2811 [PASS] rdata=32'h00000000 at addr=12'h010 is correct
+# -----------------------------------------------------------
+#       2811 [TB_WRITE] addr=12'h010 data=32'h33333333
+#       2971 [TB_READ] addr=12'h010 rdata=32'h33333333
+# -----------------------------------------------------------
+#       2971 [PASS] rdata=32'h33333333 at addr=12'h010 is correct
+# -----------------------------------------------------------
+#       2971 [TB_WRITE] addr=12'h010 data=32'haaaaaaaa
+#       3131 [TB_READ] addr=12'h010 rdata=32'haaaaaaaa
+# -----------------------------------------------------------
+#       3131 [PASS] rdata=32'haaaaaaaa at addr=12'h010 is correct
+# -----------------------------------------------------------
+#       3131 [TB_WRITE] addr=12'h010 data=32'hffffffff
+#       3291 [TB_READ] addr=12'h010 rdata=32'hffffffff
+# -----------------------------------------------------------
+#       3291 [PASS] rdata=32'hffffffff at addr=12'h010 is correct
+# -----------------------------------------------------------
+# --._._._. TIER Register ._._._.--
+#       3291 [TB_WRITE] addr=12'h014 data=32'h00000000
+#       3451 [TB_READ] addr=12'h014 rdata=32'h00000000
+# -----------------------------------------------------------
+#       3451 [PASS] rdata=32'h00000000 at addr=12'h014 is correct
+# -----------------------------------------------------------
+#       3451 [TB_WRITE] addr=12'h014 data=32'h33333333
+#       3611 [TB_READ] addr=12'h014 rdata=32'h00000001
+# -----------------------------------------------------------
+#       3611 [PASS] rdata=32'h00000001 at addr=12'h014 is correct
+# -----------------------------------------------------------
+#       3611 [TB_WRITE] addr=12'h014 data=32'haaaaaaaa
+#       3771 [TB_READ] addr=12'h014 rdata=32'h00000000
+# -----------------------------------------------------------
+#       3771 [PASS] rdata=32'h00000000 at addr=12'h014 is correct
+# -----------------------------------------------------------
+#       3771 [TB_WRITE] addr=12'h014 data=32'hffffffff
+#       3931 [TB_READ] addr=12'h014 rdata=32'h00000001
+# -----------------------------------------------------------
+#       3931 [PASS] rdata=32'h00000001 at addr=12'h014 is correct
+# -----------------------------------------------------------
+# --._._._. TISR Register ._._._.--
+#       3931 [TB_WRITE] addr=12'h018 data=32'h00000000
+#       4091 [TB_READ] addr=12'h018 rdata=32'h00000000
+# -----------------------------------------------------------
+#       4091 [PASS] rdata=32'h00000000 at addr=12'h018 is correct
+# -----------------------------------------------------------
+#       4091 [TB_WRITE] addr=12'h018 data=32'h33333333
+#       4251 [TB_READ] addr=12'h018 rdata=32'h00000000
+# -----------------------------------------------------------
+#       4251 [PASS] rdata=32'h00000000 at addr=12'h018 is correct
+# -----------------------------------------------------------
+#       4251 [TB_WRITE] addr=12'h018 data=32'haaaaaaaa
+#       4411 [TB_READ] addr=12'h018 rdata=32'h00000000
+# -----------------------------------------------------------
+#       4411 [PASS] rdata=32'h00000000 at addr=12'h018 is correct
+# -----------------------------------------------------------
+#       4411 [TB_WRITE] addr=12'h018 data=32'hffffffff
+#       4571 [TB_READ] addr=12'h018 rdata=32'h00000000
+# -----------------------------------------------------------
+#       4571 [PASS] rdata=32'h00000000 at addr=12'h018 is correct
+# -----------------------------------------------------------
+# --._._._. ThCSR Register ._._._.--
+#       4571 [TB_WRITE] addr=12'h01c data=32'h00000000
+#       4731 [TB_READ] addr=12'h01c rdata=32'h00000000
+# -----------------------------------------------------------
+#       4731 [PASS] rdata=32'h00000000 at addr=12'h01c is correct
+# -----------------------------------------------------------
+#       4731 [TB_WRITE] addr=12'h01c data=32'h33333333
+#       4891 [TB_READ] addr=12'h01c rdata=32'h00000001
+# -----------------------------------------------------------
+#       4891 [PASS] rdata=32'h00000001 at addr=12'h01c is correct
+# -----------------------------------------------------------
+#       4891 [TB_WRITE] addr=12'h01c data=32'haaaaaaaa
+#       5051 [TB_READ] addr=12'h01c rdata=32'h00000000
+# -----------------------------------------------------------
+#       5051 [PASS] rdata=32'h00000000 at addr=12'h01c is correct
+# -----------------------------------------------------------
+#       5051 [TB_WRITE] addr=12'h01c data=32'hffffffff
+#       5211 [TB_READ] addr=12'h01c rdata=32'h00000001
+# -----------------------------------------------------------
+#       5211 [PASS] rdata=32'h00000001 at addr=12'h01c is correct
+# -----------------------------------------------------------
+# --._._._. Reset Value Check._._._.--
+# --._._._. TCR Register ._._._.--
+#       5331 [TB_READ] addr=12'h000 rdata=32'h00000100
+# -----------------------------------------------------------
+#       5331 [PASS] rdata=32'h00000100 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# --._._._. TDR0 Register ._._._.--
+#       5411 [TB_READ] addr=12'h004 rdata=32'h00000000
+# -----------------------------------------------------------
+#       5411 [PASS] rdata=32'h00000000 at addr=12'h004 is correct
+# -----------------------------------------------------------
+# --._._._. TDR1 Register ._._._.--
+#       5491 [TB_READ] addr=12'h008 rdata=32'h00000000
+# -----------------------------------------------------------
+#       5491 [PASS] rdata=32'h00000000 at addr=12'h008 is correct
+# -----------------------------------------------------------
+# --._._._. TCMP0 Register ._._._.--
+#       5571 [TB_READ] addr=12'h00c rdata=32'hffffffff
+# -----------------------------------------------------------
+#       5571 [PASS] rdata=32'hffffffff at addr=12'h00c is correct
+# -----------------------------------------------------------
+# --._._._. TCMP1 Register ._._._.--
+#       5651 [TB_READ] addr=12'h010 rdata=32'hffffffff
+# -----------------------------------------------------------
+#       5651 [PASS] rdata=32'hffffffff at addr=12'h010 is correct
+# -----------------------------------------------------------
+# --._._._. TIER Register ._._._.--
+#       5731 [TB_READ] addr=12'h014 rdata=32'h00000000
+# -----------------------------------------------------------
+#       5731 [PASS] rdata=32'h00000000 at addr=12'h014 is correct
+# -----------------------------------------------------------
+# --._._._. TISR Register ._._._.--
+#       5811 [TB_READ] addr=12'h018 rdata=32'h00000000
+# -----------------------------------------------------------
+#       5811 [PASS] rdata=32'h00000000 at addr=12'h018 is correct
+# -----------------------------------------------------------
+# --._._._. THCSR Register ._._._.--
+#       5891 [TB_READ] addr=12'h01c rdata=32'h00000000
+# -----------------------------------------------------------
+#       5891 [PASS] rdata=32'h00000000 at addr=12'h01c is correct
+# -----------------------------------------------------------
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 5991 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:16 on Dec 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0

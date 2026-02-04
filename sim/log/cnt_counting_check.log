@@ -1,0 +1,190 @@
+# vsim -coverage -l cnt_counting_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit cnt_counting_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:30 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit cnt_counting_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Counter Counting  <<<<<<<<
+# ==============================/////\===========
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#        100 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#        171 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter Default Mode Timer_En= 1 Div_En=0  ._._._.--
+#        251 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#        332 cnt value: 64'hfffffffffffffff1
+# ===== Wait CNT Reach Max cycles =====
+#        611 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#        631 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#        631 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#        711 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#        791 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#        871 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter Base Mode Timer_En= 1 Div_En=1 div_val =0   ._._._.--
+#        951 [TB_WRITE] addr=12'h000 data=32'h00000003
+# ===== PSLVERR OFF =====
+#       1032 cnt value: 64'hfffffffffffffff1
+# ===== Wait CNT Reach Max cycles =====
+#       1311 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#       1331 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#       1331 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       1411 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#       1491 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#       1571 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter div_val=1 Timer_En= 1 Div_En=1    ._._._.--
+#       1651 [TB_WRITE] addr=12'h000 data=32'h00000103
+# ===== PSLVERR OFF =====
+#       1732 cnt value: 64'hfffffffffffffff0
+# ===== Wait CNT Reach Max cycles =====
+#       2311 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#       2351 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#       2351 [TB_WRITE] addr=12'h000 data=32'h00000102
+# ===== PSLVERR OFF =====
+#       2431 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#       2511 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#       2591 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter div_val=2 Timer_En= 1 Div_En=1    ._._._.--
+#       2671 [TB_WRITE] addr=12'h000 data=32'h00000203
+# ===== PSLVERR OFF =====
+#       2752 cnt value: 64'hfffffffffffffff0
+# ===== Wait CNT Reach Max cycles =====
+#       3931 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#       4011 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#       4011 [TB_WRITE] addr=12'h000 data=32'h00000202
+# ===== PSLVERR OFF =====
+#       4091 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#       4171 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#       4251 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter div_val=3 Timer_En= 1 Div_En=1    ._._._.--
+#       4331 [TB_WRITE] addr=12'h000 data=32'h00000303
+# ===== PSLVERR OFF =====
+#       4412 cnt value: 64'hfffffffffffffff0
+# ===== Wait CNT Reach Max cycles =====
+#       6791 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#       6951 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#       6951 [TB_WRITE] addr=12'h000 data=32'h00000302
+# ===== PSLVERR OFF =====
+#       7031 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#       7111 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#       7191 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter div_val=4 Timer_En= 1 Div_En=1    ._._._.--
+#       7271 [TB_WRITE] addr=12'h000 data=32'h00000403
+# ===== PSLVERR OFF =====
+#       7352 cnt value: 64'hfffffffffffffff0
+# ===== Wait CNT Reach Max cycles =====
+#      12131 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#      12451 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#      12451 [TB_WRITE] addr=12'h000 data=32'h00000402
+# ===== PSLVERR OFF =====
+#      12531 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#      12611 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#      12691 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter div_val=5 Timer_En= 1 Div_En=1    ._._._.--
+#      12771 [TB_WRITE] addr=12'h000 data=32'h00000503
+# ===== PSLVERR OFF =====
+#      12852 cnt value: 64'hfffffffffffffff0
+# ===== Wait CNT Reach Max cycles =====
+#      22431 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#      23071 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#      23071 [TB_WRITE] addr=12'h000 data=32'h00000502
+# ===== PSLVERR OFF =====
+#      23151 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#      23231 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#      23311 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter div_val=6 Timer_En= 1 Div_En=1    ._._._.--
+#      23391 [TB_WRITE] addr=12'h000 data=32'h00000603
+# ===== PSLVERR OFF =====
+#      23472 cnt value: 64'hfffffffffffffff0
+# ===== Wait CNT Reach Max cycles =====
+#      42651 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#      43931 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#      43931 [TB_WRITE] addr=12'h000 data=32'h00000602
+# ===== PSLVERR OFF =====
+#      44011 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#      44091 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#      44171 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter div_val=7 Timer_En= 1 Div_En=1    ._._._.--
+#      44251 [TB_WRITE] addr=12'h000 data=32'h00000703
+# ===== PSLVERR OFF =====
+#      44332 cnt value: 64'hfffffffffffffff0
+# ===== Wait CNT Reach Max cycles =====
+#      82711 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#      85271 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#      85271 [TB_WRITE] addr=12'h000 data=32'h00000702
+# ===== PSLVERR OFF =====
+#      85351 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# ===== Set Counter Value Via Setting TDR0, TDR1 =====
+#      85431 [TB_WRITE] addr=12'h004 data=32'hfffffff0
+#      85511 [TB_WRITE] addr=12'h008 data=32'hffffffff
+# --._._._. Set Up Counter div_val=8 Timer_En= 1 Div_En=1    ._._._.--
+#      85591 [TB_WRITE] addr=12'h000 data=32'h00000803
+# ===== PSLVERR OFF =====
+#      85672 cnt value: 64'hfffffffffffffff0
+# ===== Wait CNT Reach Max cycles =====
+#     162451 [PASS] Overflow is asserted
+# ===== Wait CNT -> 0  =====
+#     167571 [PASS] Counter continue counting value 64'h0000000000000000
+# ===== CLear all to 0 =====
+#     167571 [TB_WRITE] addr=12'h000 data=32'h00000802
+# ===== PSLVERR OFF =====
+#     167651 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 167831 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:31 on Dec 11,2025, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0

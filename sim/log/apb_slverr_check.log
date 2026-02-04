@@ -1,0 +1,242 @@
+# vsim -coverage -l apb_slverr_check.log -c test_bench -voptargs="+cover=bcesft" -assertdebug -do "coverage save -onexit apb_slverr_check.ucdb; log -r /*;run -all" 
+# Start time: 21:02:39 on Dec 11,2025
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
+# //  Questa Intel Starter FPGA Edition-64
+# //  Version 2024.3 linux_x86_64 Sep 10 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading work.test_bench(fast)
+# coverage save -onexit apb_slverr_check.ucdb
+#  log -r /*
+# run -all
+# ===========///\\==============================
+# >>>>>>>> Pat name: Check APB  SLAVE ERR <<<<<<<<
+# ==============================/////\===========
+# ===== Clear all to 0 =====
+#        100 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# --._._._. When Write div_val Value >8  ._._._.--
+# ===== div_val = 9
+#        171 [TB_WRITE] addr=12'h000 data=32'h00000900
+# ===== PSLVERR ON =====
+#        331 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        331 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 10
+#        331 [TB_WRITE] addr=12'h000 data=32'h00000a00
+# ===== PSLVERR ON =====
+#        491 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        491 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 11
+#        491 [TB_WRITE] addr=12'h000 data=32'h00000b00
+# ===== PSLVERR ON =====
+#        651 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        651 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 12
+#        651 [TB_WRITE] addr=12'h000 data=32'h00000c00
+# ===== PSLVERR ON =====
+#        811 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        811 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 13
+#        811 [TB_WRITE] addr=12'h000 data=32'h00000d00
+# ===== PSLVERR ON =====
+#        971 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#        971 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 14
+#        971 [TB_WRITE] addr=12'h000 data=32'h00000e00
+# ===== PSLVERR ON =====
+#       1131 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1131 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 15
+#       1131 [TB_WRITE] addr=12'h000 data=32'h00000f00
+# ===== PSLVERR ON =====
+#       1291 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#       1291 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# --._._._. When Timer Enable - Change div-val  ._._._.--
+# ===== Set Timer Enable =====
+#       1291 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       1451 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       1451 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 0
+#       1451 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#       1611 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       1611 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Set Timer Enable =====
+#       1611 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       1771 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       1771 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 1
+#       1771 [TB_WRITE] addr=12'h000 data=32'h00000100
+# ===== PSLVERR ON =====
+#       1931 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       1931 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Set Timer Enable =====
+#       1931 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       2091 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       2091 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 2
+#       2091 [TB_WRITE] addr=12'h000 data=32'h00000200
+# ===== PSLVERR ON =====
+#       2251 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       2251 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Set Timer Enable =====
+#       2251 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       2411 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       2411 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 3
+#       2411 [TB_WRITE] addr=12'h000 data=32'h00000300
+# ===== PSLVERR ON =====
+#       2571 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       2571 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Set Timer Enable =====
+#       2571 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       2731 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       2731 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 4
+#       2731 [TB_WRITE] addr=12'h000 data=32'h00000400
+# ===== PSLVERR ON =====
+#       2891 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       2891 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Set Timer Enable =====
+#       2891 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       3051 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       3051 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 5
+#       3051 [TB_WRITE] addr=12'h000 data=32'h00000500
+# ===== PSLVERR ON =====
+#       3211 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       3211 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Set Timer Enable =====
+#       3211 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       3371 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       3371 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 6
+#       3371 [TB_WRITE] addr=12'h000 data=32'h00000600
+# ===== PSLVERR ON =====
+#       3531 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       3531 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Set Timer Enable =====
+#       3531 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       3691 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       3691 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 7
+#       3691 [TB_WRITE] addr=12'h000 data=32'h00000700
+# ===== PSLVERR ON =====
+#       3851 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       3851 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Set Timer Enable =====
+#       3851 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR OFF =====
+#       4011 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       4011 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== div_val = 8
+#       4011 [TB_WRITE] addr=12'h000 data=32'h00000800
+# ===== PSLVERR ON =====
+#       4171 [TB_READ] addr=12'h000 rdata=32'h00000001
+# -----------------------------------------------------------
+#       4171 [PASS] rdata=32'h00000001 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Clear all to 0 =====
+#       4171 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+# --._._._. When Timer Enable - Change div-en ._._._.--
+# ===== Set Timer Enable And div_en, div_val =====
+#       4251 [TB_WRITE] addr=12'h000 data=32'h00000003
+# ===== PSLVERR OFF =====
+#       4411 [TB_READ] addr=12'h000 rdata=32'h00000003
+# -----------------------------------------------------------
+#       4411 [PASS] rdata=32'h00000003 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Deassert Div_En =====
+#       4411 [TB_WRITE] addr=12'h000 data=32'h00000001
+# ===== PSLVERR ON =====
+#       4571 [TB_READ] addr=12'h000 rdata=32'h00000003
+# -----------------------------------------------------------
+#       4571 [PASS] rdata=32'h00000003 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Deassert Timer_En =====
+#       4571 [TB_WRITE] addr=12'h000 data=32'h00000002
+# ===== PSLVERR OFF =====
+#       4731 [TB_READ] addr=12'h000 rdata=32'h00000002
+# -----------------------------------------------------------
+#       4731 [PASS] rdata=32'h00000002 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# ===== Deassert Div_En =====
+#       4731 [TB_WRITE] addr=12'h000 data=32'h00000000
+# ===== PSLVERR OFF =====
+#       4891 [TB_READ] addr=12'h000 rdata=32'h00000000
+# -----------------------------------------------------------
+#       4891 [PASS] rdata=32'h00000000 at addr=12'h000 is correct
+# -----------------------------------------------------------
+# Test_result PASSED
+# ** Note: $finish    : ../tb/test_bench.v(70)
+#    Time: 4991 ns  Iteration: 0  Instance: /test_bench
+# Saving coverage database on exit...
+# End time: 21:02:39 on Dec 11,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
